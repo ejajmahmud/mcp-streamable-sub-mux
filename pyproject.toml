@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-streamable-sub-mux"
+version = "0.1.0"
+description = "Multiplexes and tracks subscriptions/listen POST-response SSE streams for listChanged notifications with monotonic IDs and replay buffers"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-streamable-sub-mux = "mcp_streamable_sub_mux.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_streamable_sub_mux*"]
